@@ -1,0 +1,3 @@
+In today’s life when we are busy with our work and do not take care of our health and body. We eat anything like junk food, we can take care of our body with the help of yoga. 100 hrs of yoga teacher training course is specially designed to create awareness of yoga also very helpful to find joy in your practices. With the help of this you can also connect with like-minded people as well as become part of a global yoga family.
+
+[click here](https://spirituallifehome.com/100-hour-yoga-teacher-training-rishikesh-india.php)
